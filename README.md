@@ -9,7 +9,6 @@ Building projects, exploring technologies, and turning ideas into reality.
 <br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-ItsMeBun-181717?style=flat-square&logo=github)](https://github.com/ItsMebun)
-[![Profile Views](https://komarev.com/ghpvc/?username=ItsMebun&style=flat-square&color=555555&label=Profile+Views)](https://github.com/ItsMebun)
 
 </div>
 
